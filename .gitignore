@@ -1,0 +1,16 @@
+structure.txt
+.venv/
+venv/
+.idea/
+.vscode/*
+!.vscode/settings.json
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+*.log
